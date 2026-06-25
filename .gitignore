@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Relatórios gerados (não versionar)
+reports/*.json
+reports/*.csv
+reports/*.html
+
+# Credenciais
+.env
+*.csv
+!example*.csv
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+
+# Sistema
+.DS_Store
+Thumbs.db
